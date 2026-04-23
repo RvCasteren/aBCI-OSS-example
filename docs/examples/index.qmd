@@ -48,6 +48,8 @@ Here are the example notebooks available in this repository. Click on any card t
 
 ::: {.grid}
 
+
+
 ::: {.g-col-12 .g-col-md-6}
 ::: {.card}
 ![NumPy arrays visualization](_assets/numpy_intro_thumb.png){.card-img-top}
@@ -63,6 +65,24 @@ Learn the basics of NumPy arrays, including creation, operations, and statistica
 :::
 :::
 :::
+
+::: {.g-col-12 .g-col-md-6}
+::: {.card}
+![ERP preprocessing using MNE](_assets/MNE_tutorial_thumbnail.png){.card-img-top}
+
+::: {.card-body}
+### [ERP preprocessing using MNE](MNE_tutorial.ipynb)
+
+A step-by-step introduction to ERP preprocessing using MNE, including filtering,
+event extraction, epoching, and visualization.
+
+**Topics**: eeg, erp, MNE
+
+**Authors**: Chiara benini, Loeki de Bruin, Remi van Casteren, Jesse Manders
+:::
+:::
+:::
+
 
 :::
 
